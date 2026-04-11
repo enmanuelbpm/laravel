@@ -42,4 +42,31 @@ public function AreaTriangulo($area,$b){
 }
 public
 }
+ public function areaRectangulo($Base,$Altura){
 
+       $areaR=$Base*$Altura;
+
+       return $areaR;
+
+    }
+    public function areaParalelogramo($Base,$Altura){
+
+       $areaP=$Base*$Altura;
+
+       return $areaP;
+
+    }
+    public function areaCirculo($radio){
+
+       $areaC=($radio*$radio)*3.14;
+
+       return $areaC;
+
+    }
+     public function areaTrapecio($baseMayor,$basemenor,$altura){
+
+       $areaTrape=(($baseMayor+$baseMenor)*$altura)/2;
+
+       return $areaTrape;
+
+    }
