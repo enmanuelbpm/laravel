@@ -22,4 +22,5 @@ Route::get('operacionesDividir/{num1}/{num2}',[OperacionesController::class,'div
 
 
 Route::get('AreaCuadrado/{area}/{base}',[OperacionesController::class,'AreaCuadrado']);
-
+Route::get('AreaRectangulo/{area}/{base}',[OperacionesController::class,'AreaRectangulo']);
+Route::get('AreaParalelogramo/{area}/{base}',[OperacionesController::class,'AreaParalelogramo']);
